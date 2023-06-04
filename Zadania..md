@@ -1,5 +1,5 @@
 **_Zadania do realizacji od strony użytkownika:_**
-Przez  ✔  oznaczamy zadania zrealizowane.
+_Przez  ✔  oznaczamy zadania zrealizowane._
 1. Rejestruj się     ✔
 1. Loguj/wyloguj     ✔
 1. Edytuj konto     ✔
